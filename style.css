@@ -1,0 +1,38 @@
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Es Teler Segar Manggung Mangu</h1>
+    <p>Segar • Manis • Nikmat</p>
+</header>
+
+<div class="container">
+    <div class="product">
+        <img src="https://i.ibb.co/Y7p2c0Y/esteler.jpg" alt="Es Teler Segar">
+
+        <h2>Es Teler Spesial</h2>
+        <p>Rasakan kesegaran Es Teler dengan campuran alpukat, kelapa muda, nangka, dan susu kental manis. Dibuat fresh setiap hari!</p>
+
+        <div class="price">Rp 10.000 / porsi</div>
+
+        <!-- Tombol WhatsApp -->
+        <a href="https://wa.me/6285800117925?text=Halo%20saya%20mau%20pesan%20Es%20Teler" 
+           class="wa-button" target="_blank">
+            Pesan via WhatsApp
+        </a>
+
+        <!-- Google Maps -->
+        <h3 style="margin-top:20px;">Lokasi Kami:</h3>
+        <iframe 
+            src="https://www.google.com/maps?q=manggung+mangu,plantungan,kendal&output=embed">
+        </iframe>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Es Teler Segar Manggung Mangu
+</footer>
+
+</body>
+</html>
